@@ -8,11 +8,11 @@ The SQ-MB is the main board of the Siliqs nRF54L15 product family:
 
 - Nordic **nRF54L15** (Arm Cortex-M33, 128 MHz, Bluetooth® LE, on-board chip antenna)
 - Semtech **SX1262** LoRa transceiver with a Skyworks **SE2435L** PA / LNA front end and a 32 MHz TCXO. RF matching is tuned for 920 – 925 MHz.
-- Nordic **nPM1300** PMIC: Li-ion charging, ship mode (0.42 µA), System OFF 2.0 µA (measured on Rev A)
+- Nordic **nPM1300** PMIC: Li-ion charging, ship mode 0.36 µA, System OFF 1.97 µA (measured)
 - USB-C 5 V (power only), 9 – 24 V DC input, RS485 with surge protection, 4 opto-isolated inputs, 2 PhotoMOS outputs, 1 analogue input, GNSS header, SWD header
 - 54.0 × 44.5 mm, 6-layer PCB
 
-> **Status:** hardware Rev B, preliminary documentation (Rev 0.2). Values marked TBC in the datasheet are not yet confirmed.
+> **Status:** preliminary documentation (Rev 0.2). Values marked TBC in the datasheet are not yet confirmed.
 
 ## Contents
 
@@ -20,7 +20,7 @@ The SQ-MB is the main board of the Siliqs nRF54L15 product family:
 |---|---|
 | [`docs/SQ-MB_Datasheet.pdf`](docs/SQ-MB_Datasheet.pdf) | Datasheet (English), Rev 0.2 |
 | [`docs/SQ-MB_Datasheet_zh-TW.pdf`](docs/SQ-MB_Datasheet_zh-TW.pdf) | Datasheet (Traditional Chinese), Rev 0.2 |
-| [`hardware/SQ-MB_RevB_Schematic_2026-11-30.pdf`](hardware/SQ-MB_RevB_Schematic_2026-11-30.pdf) | Schematic, hardware Rev B (the title block reads "SQ-MBv2 Rev B"). Component values are not shown. |
+| [`hardware/SQ-MB_RevB_Schematic_2026-11-30.pdf`](hardware/SQ-MB_RevB_Schematic_2026-11-30.pdf) | Schematic. Component values are not shown. |
 | [`images/sqmb_layout.png`](images/sqmb_layout.png) | Board layout and main connectors |
 | [`images/sqmb_pinout.png`](images/sqmb_pinout.png) | Pin assignment (U8, U18, CN2, U16) |
 | Releases | Firmware images and release notes (coming) |
@@ -31,7 +31,7 @@ The SQ-MB is the main board of the Siliqs nRF54L15 product family:
 
 ![SQ-MB pin assignment](images/sqmb_pinout.png)
 
-U8 (External HEAD, 8-pin) and U18 (I/O, 10-pin) are the 2.54 mm sockets on the bottom tab; CN2 is the 1.25 mm GNSS header; U16 is the 1.25 mm SWD header. MCU pins are for hardware Rev B. See section 3.2 of the datasheet for I/O characteristics.
+U8 (External HEAD, 8-pin) and U18 (I/O, 10-pin) are the 2.54 mm sockets on the bottom tab; CN2 is the 1.25 mm GNSS header; U16 is the 1.25 mm SWD header. See section 3.2 of the datasheet for I/O characteristics.
 
 ## Getting started
 
