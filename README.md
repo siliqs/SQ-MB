@@ -22,9 +22,16 @@ The SQ-MB is the main board of the Siliqs nRF54L15 product family:
 | [`docs/SQ-MB_Datasheet_zh-TW.pdf`](docs/SQ-MB_Datasheet_zh-TW.pdf) | Datasheet (Traditional Chinese), Rev 0.2 |
 | [`hardware/SQ-MB_RevB_Schematic_2026-11-30.pdf`](hardware/SQ-MB_RevB_Schematic_2026-11-30.pdf) | Schematic, hardware Rev B (the title block reads "SQ-MBv2 Rev B"). Component values are not shown. |
 | [`images/sqmb_layout.png`](images/sqmb_layout.png) | Board layout and main connectors |
+| [`images/sqmb_pinout.png`](images/sqmb_pinout.png) | Pin assignment (U8, U18, CN2, U16) |
 | Releases | Firmware images and release notes (coming) |
 
 ![Board layout](images/sqmb_layout.png)
+
+## Pin assignment
+
+![SQ-MB pin assignment](images/sqmb_pinout.png)
+
+U8 (External HEAD, 8-pin) and U18 (I/O, 10-pin) are the 2.54 mm sockets on the bottom tab; CN2 is the 1.25 mm GNSS header; U16 is the 1.25 mm SWD header. MCU pins are for hardware Rev B. See section 3.2 of the datasheet for I/O characteristics.
 
 ## Getting started
 
